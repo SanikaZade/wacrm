@@ -1,0 +1,20 @@
+project_id = "wacrm"
+
+[db]
+port = 55000
+shadow_port = 55001
+major_version = 17
+
+[api]
+port = 55002
+
+[studio]
+port = 55003
+enabled = false
+
+[analytics]
+port = 55007
+enabled = false
+
+[local_smtp]
+enabled = false
